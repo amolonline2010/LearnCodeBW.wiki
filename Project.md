@@ -2,7 +2,7 @@ Welcome to the LearnCodeBW wiki!
 
 Project topic is
 
-Hospital management system (HMS)
+COVID-19_Hospital management system (COV19-HMS)
 
 Group Members
 1) Pravin Khandare
