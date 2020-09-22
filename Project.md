@@ -2,15 +2,21 @@ Welcome to the LearnCodeBW wiki!
 
 Project topic is
 
-COVID-19_Hospital management system (COV19-HMS)
+Hospital Management System
 
-Synopsis- Patient-The system will be able to keep track of  2) Positive detected,3) Isolated 4) Discharged
-5) Deaths- total and daily 6) Active cases.
+Our project hospital management system includes registration of patients, storing their details into the system, our software has the facility to give a unique id for every patient and stores the details of every patient and the staff automatically. It includes a search facility to know the current status of each room. User can search availability of a doctor and the details of a patient using the id. The hospital management system can be entered using a username and password. It is accessible either by an administrator, accountant and  receptionist. Only they can add data into the database. The data can be retrieved easily. 
 
-Workers- details and management of all workers, doctors, nurses and all staff
-Garbage collection- Keep track of all medical garbage collected and disposed
-Bed allocation, de allocation, Ambulance availability.
+Admin role- 1) Add, delete, modify doctor /staff
+	    2) Username, password generation
+            3) Modify patient details
+	    4) Enter patient daily status/treatment
+            5) Room allocation- ICU, general ward, special room
 
+Receptionist-1) Register new patient
+             2) Discharge patient
+             3) Appointment
+
+Accountant- 1) Bill calculation and payment
 
 
 Group Members
